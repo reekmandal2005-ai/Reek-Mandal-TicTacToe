@@ -214,7 +214,19 @@ Reek-Mandal-TicTacToe/
 
 \- 📈 Advanced statistics.
 
+## 📥 Download for Windows
 
+Download and play the standalone Windows version.
+
+### Latest Version: v1.0
+
+[⬇️ Download Reek Mandal Tic Tac Toe](https://github.com/reekmandal2005-ai/Reek-Mandal-TicTacToe/releases/latest)
+
+1. Download the EXE file.
+2. Open the downloaded file.
+3. Enjoy the game!
+
+*Note: Windows may display a security warning for independently developed applications.*
 
 \## 👨‍💻 Developer
 
