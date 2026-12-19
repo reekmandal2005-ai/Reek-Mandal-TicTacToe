@@ -1,4 +1,4 @@
-\# 🎮 REEK MANDAL – TIC TAC TOE CHALLENGE
+# 🎮 REEK MANDAL – TIC TAC TOE CHALLENGE
 
 
 
@@ -36,7 +36,7 @@
 
 
 
-\## 🚀 About the Project
+## 🚀 About the Project
 
 
 
